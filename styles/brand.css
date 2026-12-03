@@ -27,7 +27,7 @@
   --button-glass-bg: rgb(209 209 251 / 20%);
 
   /* section backgrounds */
-  --section-hero-gradient: linear-gradient(195deg, rgb(10 0 30) 0%, rgb(2 0 10) 80%, rgb(12 29 50) 100%);
+  --section-hero-gradient: radial-gradient(60% 50% at 20% 25%, rgb(70 50 140 / 55%) 0%, rgb(70 50 140 / 0%) 100%), radial-gradient(50% 45% at 85% 15%, rgb(90 70 190 / 35%) 0%, rgb(90 70 190 / 0%) 100%), linear-gradient(195deg, rgb(28 18 62) 0%, rgb(12 8 30) 80%, rgb(10 14 32) 100%);
   --section-dark-panel-gradient: radial-gradient(88.74% 117.03% at 0% 1.38%, rgb(14 15 32) 0%, rgb(14 16 35) 26.36%, rgb(14 15 32) 33.88%, rgb(14 15 33) 40.23%, rgb(0 0 0) 63.04%);
   --section-navy-panel-gradient: radial-gradient(157.51% 137.52% at 0% 5.54%, rgb(13 13 24) 0%, rgb(14 13 25) 18.18%, rgb(15 14 28) 22.9%, rgb(16 15 29) 35.16%, rgb(17 16 31) 45.43%, rgb(18 17 31) 56.61%, rgb(12 11 22) 79.4%, rgb(10 9 17) 100%);
   --section-radius: 40px;

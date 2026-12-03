@@ -67,7 +67,7 @@ body.appear {
 }
 
 header {
-  height: var(--nav-height);
+  height: calc(var(--nav-height) + 36px); /* nav + announcement banner */
 }
 
 header .header,

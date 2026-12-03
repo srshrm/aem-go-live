@@ -108,6 +108,21 @@ export default async function decorate(block) {
     if (section) section.classList.add(`nav-${c}`);
   });
 
+  // optional 4th section is the announcement banner, shown above the nav
+  const banner = nav.children[3];
+  if (banner) {
+    banner.classList.add('nav-banner');
+    banner.setAttribute('role', 'region');
+    banner.setAttribute('aria-label', 'Announcement');
+    const close = document.createElement('button');
+    close.type = 'button';
+    close.className = 'nav-banner-close';
+    close.setAttribute('aria-label', 'Dismiss announcement');
+    close.textContent = '×';
+    close.addEventListener('click', () => banner.remove());
+    banner.append(close);
+  }
+
   const navBrand = nav.querySelector('.nav-brand');
   const brandLink = navBrand.querySelector('.button');
   if (brandLink) {
@@ -155,6 +170,7 @@ export default async function decorate(block) {
 
   const navWrapper = document.createElement('div');
   navWrapper.className = 'nav-wrapper';
+  if (banner) navWrapper.append(banner);
   navWrapper.append(nav);
   block.append(navWrapper);
 }

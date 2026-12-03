@@ -17,3 +17,4 @@ migration-work/
 catalog/
 content/
 .agents/
+.playwright-mcp
