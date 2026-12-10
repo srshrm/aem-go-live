@@ -47,7 +47,9 @@ export default {
   // server route that holds the engine's credentials (the edge route
   // /pzn/decide, or the engine's proxy).
   api: {
-    endpoint: '',
+    // The edge worker's route; it adds the Salesforce MCP credentials and
+    // adapter. Where no worker runs (aem.page) it 404s and Rule rows decide.
+    endpoint: '/pzn/decide',
     // Engine profile: 'generic' or 'of1' (limits the validator checks).
     engine: 'generic',
     // ms for the engine request; the section budget still applies.

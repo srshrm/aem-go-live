@@ -1,0 +1,9 @@
+# Demo stand-in for Salesforce Marketing Cloud Personalization (MCP) server-side
+# Event API. Not Salesforce code; replace with the real MCP endpoint for production.
+name = "frameio-sfmc-mock"
+main = "src/index.mjs"
+workers_dev = true
+compatibility_date = "2025-03-17"
+
+# Optional: require Basic auth. Set the same "<id>:<secret>" as the edge
+# worker's PZN_API_KEY:  npx wrangler secret put MCP_API_TOKEN

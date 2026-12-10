@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "name": "frameio-sfmc-mock",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev --port 8788",
+    "deploy": "wrangler deploy"
+  }
+}
